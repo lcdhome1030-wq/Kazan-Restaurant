@@ -1,0 +1,6 @@
+{
+  "name": "Kazan Kebab Restaurant",
+  "description": "Authentic Central Asian & Uzbek cuisine in Joliet, Illinois. Traditional plov, charcoal shashlik skewers, hand-pleated manti, tandyr samsa, lagman, and Silk Road hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
